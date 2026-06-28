@@ -1,0 +1,1183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>18 Amazon Hacks — The Operator's Field Guide | Canopy Management</title>
+<meta name="description" content="Eighteen Amazon operators gave away their single best hack. Canopy Management turned it into one field guide: free AMC data, AI creative, Reserved Share of Voice, the 5-click profit audit, AEO for Alexa, and more." />
+<link rel="icon" href="assets/canopy-mark.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+/* ============================================================
+   18 Amazon Hacks — The Operator's Field Guide
+   Canopy Management. Light / organic / expert.
+   Tan paper background, forest-to-leaf green gradient header,
+   Fraunces editorial serif + Figtree sans, warm gold + coral accents.
+   ============================================================ */
+:root{
+  --paper:      #ece2cf;   /* tan base */
+  --paper-2:    #f4ecdd;   /* lighter warm cream */
+  --paper-3:    #e3d7bf;   /* deeper tan for bands */
+  --card:       #f7f1e4;   /* card surface */
+  --card-edge:  rgba(40,58,46,.12);
+  --ink:        #243029;   /* greenish charcoal */
+  --ink-2:      #36433a;
+  --body:       #54604f;   /* muted body text */
+  --body-dim:   #7d8676;
+  --green-deep: #1f4a2e;
+  --green:      #3c843f;
+  --green-2:    #56a64f;
+  --leaf:       #8cc63f;
+  --leaf-2:     #a9d96a;
+  --gold:       #bd8b35;
+  --gold-2:     #d6a64a;
+  --coral:      #cc6645;
+  --coral-soft: rgba(204,102,69,.12);
+  --line:       rgba(40,58,46,.12);
+  --line-soft:  rgba(40,58,46,.07);
+  --shadow:     0 18px 50px -20px rgba(31,74,46,.35);
+  --shadow-sm:  0 8px 24px -14px rgba(31,74,46,.45);
+  --serif: "Fraunces", Georgia, "Times New Roman", serif;
+  --sans:  "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --maxw: 1120px;
+  --grad: linear-gradient(125deg, #1c462b 0%, #2f6d3a 46%, #5aa84d 78%, #8cc63f 100%);
+}
+
+*{ box-sizing:border-box; margin:0; padding:0; }
+html{ scroll-behavior:smooth; }
+body{
+  font-family:var(--sans);
+  color:var(--body);
+  background:
+    radial-gradient(110% 70% at 88% -5%, rgba(140,198,63,.10) 0%, transparent 55%),
+    radial-gradient(90% 60% at 5% 102%, rgba(60,132,63,.08) 0%, transparent 55%),
+    var(--paper);
+  background-attachment:fixed;
+  line-height:1.62;
+  font-size:18px;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+h1,h2,h3,h4{ font-family:var(--serif); color:var(--ink); font-weight:500; line-height:1.06; letter-spacing:-.012em; }
+strong,b{ color:var(--ink); font-weight:700; }
+em{ font-style:italic; color:var(--green); }
+a{ color:var(--green); text-decoration:none; }
+::selection{ background:rgba(140,198,63,.35); color:var(--ink); }
+
+/* ---------- scroll progress ---------- */
+.progress-bar{
+  position:fixed; top:0; left:0; height:3px; width:0%;
+  background:linear-gradient(90deg, var(--green-deep), var(--leaf)); z-index:300;
+  transition:width .08s linear;
+}
+
+/* ---------- top nav ---------- */
+.topnav{
+  position:fixed; top:0; left:0; right:0; z-index:200;
+  display:flex; align-items:center; justify-content:space-between;
+  padding:13px 28px;
+  background:rgba(244,236,221,.82); backdrop-filter:blur(14px) saturate(1.2);
+  border-bottom:1px solid var(--line);
+}
+.topnav .brand{ display:flex; align-items:center; gap:11px; }
+.topnav .brand img{ height:30px; }
+.topnav nav{ display:flex; gap:4px; }
+.topnav nav a{
+  color:var(--ink-2); font-size:14px; font-weight:600; padding:8px 13px; border-radius:9px;
+  transition:.2s; letter-spacing:.005em;
+}
+.topnav nav a:hover{ color:var(--green-deep); background:rgba(140,198,63,.16); }
+.nav-cta{ display:flex; align-items:center; gap:8px; }
+.btn-call{
+  background:var(--green-deep); color:#f4ecdd; font-weight:700; font-size:14px;
+  padding:9px 17px; border-radius:10px; border:none; cursor:pointer;
+  transition:.22s; font-family:var(--sans); white-space:nowrap;
+}
+.btn-call:hover{ background:var(--green); transform:translateY(-1px); box-shadow:var(--shadow-sm); }
+.btn-print{
+  background:transparent; color:var(--ink-2); font-weight:600; font-size:13px;
+  padding:9px 12px; border-radius:10px; border:1px solid var(--card-edge); cursor:pointer;
+  transition:.2s; font-family:var(--sans);
+}
+.btn-print:hover{ border-color:var(--green-2); color:var(--green-deep); }
+
+/* ---------- shell ---------- */
+.wrap{ max-width:var(--maxw); margin:0 auto; padding:0 30px; }
+section{ padding:88px 0; }
+.reveal{ opacity:0; transform:translateY(30px); transition:opacity .8s cubic-bezier(.2,.7,.2,1), transform .8s cubic-bezier(.2,.7,.2,1); }
+.reveal.in{ opacity:1; transform:none; }
+.reveal.d1{ transition-delay:.08s; } .reveal.d2{ transition-delay:.16s; }
+.reveal.d3{ transition-delay:.24s; } .reveal.d4{ transition-delay:.32s; }
+
+/* ============================================================
+   HERO — green gradient header
+   ============================================================ */
+.hero{
+  position:relative; color:#eef3e3; overflow:hidden;
+  background:var(--grad);
+  padding:150px 0 110px;
+  border-bottom-left-radius:40px; border-bottom-right-radius:40px;
+  box-shadow:0 30px 80px -40px rgba(28,70,43,.7);
+}
+.hero::after{ /* organic grain/leaf texture */
+  content:""; position:absolute; inset:0; pointer-events:none; opacity:.5;
+  background:
+    radial-gradient(40% 50% at 85% 18%, rgba(255,255,255,.14) 0%, transparent 60%),
+    radial-gradient(50% 60% at 12% 88%, rgba(20,50,28,.45) 0%, transparent 55%);
+}
+.hero .mark-wm{
+  position:absolute; right:-60px; top:40px; width:520px; opacity:.10;
+  transform:rotate(-8deg); pointer-events:none;
+  animation:floaty 9s ease-in-out infinite;
+}
+@keyframes floaty{ 0%,100%{ transform:rotate(-8deg) translateY(0);} 50%{ transform:rotate(-8deg) translateY(-16px);} }
+.hero .wrap{ position:relative; z-index:2; }
+.hero .mark{ width:74px; margin-bottom:30px; filter:drop-shadow(0 10px 26px rgba(10,30,16,.4)); }
+.hero .eyebrow{
+  display:inline-flex; align-items:center; gap:14px; color:#d6efba;
+  font-size:13px; font-weight:700; letter-spacing:.24em; text-transform:uppercase; margin-bottom:24px;
+}
+.hero .eyebrow .rule{ width:42px; height:2px; background:var(--leaf-2); }
+.hero h1{ font-size:clamp(48px, 8.4vw, 104px); line-height:.98; max-width:15ch; color:#fbfdf6; font-weight:600; }
+.hero h1 .it{ font-style:italic; font-weight:500; color:#dff0bf; }
+.hero .lead{ font-size:clamp(19px,2.3vw,25px); color:#e3eed4; max-width:58ch; margin-top:28px; line-height:1.5; }
+.hero .lead b{ color:#fff; }
+.hero .meta-row{ display:flex; flex-wrap:wrap; gap:12px; margin-top:36px; }
+.chip{
+  display:inline-flex; align-items:center; gap:9px; font-size:14px; font-weight:600;
+  color:#eef3e3; background:rgba(255,255,255,.10); border:1px solid rgba(255,255,255,.18);
+  padding:9px 15px; border-radius:100px; backdrop-filter:blur(4px);
+}
+.chip .dot{ width:8px; height:8px; border-radius:50%; background:var(--leaf-2); box-shadow:0 0 10px var(--leaf-2); }
+.hero-cta{ margin-top:40px; display:flex; flex-wrap:wrap; gap:14px; align-items:center; }
+.btn-lg{
+  display:inline-flex; align-items:center; gap:10px; font-family:var(--sans); font-weight:700; font-size:16px;
+  padding:15px 26px; border-radius:13px; cursor:pointer; border:none; transition:.22s;
+}
+.btn-cream{ background:#f6f1e4; color:var(--green-deep); }
+.btn-cream:hover{ transform:translateY(-2px); box-shadow:0 16px 36px -16px rgba(10,30,16,.6); }
+.btn-ghost{ background:rgba(255,255,255,.08); color:#eef3e3; border:1px solid rgba(255,255,255,.28); }
+.btn-ghost:hover{ background:rgba(255,255,255,.16); }
+.btn-lg .arr{ transition:transform .2s; }
+.btn-lg:hover .arr{ transform:translateX(4px); }
+
+/* ---------- hero stat strip ---------- */
+.hero-stats{
+  margin-top:56px; display:grid; grid-template-columns:repeat(4,1fr); gap:0;
+  border:1px solid rgba(255,255,255,.18); border-radius:18px; overflow:hidden;
+  background:rgba(255,255,255,.06); backdrop-filter:blur(6px);
+}
+.hero-stats .s{ padding:24px 22px; border-right:1px solid rgba(255,255,255,.14); }
+.hero-stats .s:last-child{ border-right:none; }
+.hero-stats .s .n{ font-family:var(--serif); font-size:clamp(28px,3.6vw,42px); color:#fbfdf6; font-weight:600; line-height:1; letter-spacing:-.02em; }
+.hero-stats .s .l{ font-size:12.5px; color:#cfe3b4; text-transform:uppercase; letter-spacing:.1em; margin-top:9px; font-weight:600; }
+
+.scroll-hint{ margin-top:46px; color:#cfe3b4; font-size:12px; letter-spacing:.22em; text-transform:uppercase; display:flex; align-items:center; gap:10px; }
+.scroll-hint .arrow{ animation:bob 1.8s ease-in-out infinite; }
+@keyframes bob{ 0%,100%{ transform:translateY(0);} 50%{ transform:translateY(6px);} }
+
+/* ============================================================
+   SECTION HEADERS
+   ============================================================ */
+.sec-head{ margin-bottom:44px; max-width:74ch; }
+.sec-head .kicker{ color:var(--green); font-size:13px; font-weight:800; letter-spacing:.2em; text-transform:uppercase; display:flex; align-items:center; gap:13px; margin-bottom:16px; }
+.sec-head .kicker .num{ font-family:var(--serif); font-style:italic; color:var(--gold); font-size:17px; letter-spacing:0; }
+.sec-head h2{ font-size:clamp(33px,5.2vw,56px); max-width:18ch; font-weight:600; }
+.sec-head .sub{ font-size:19px; color:var(--body); max-width:64ch; margin-top:18px; line-height:1.55; }
+
+/* ============================================================
+   THE SHIFT
+   ============================================================ */
+.shift-grid{ display:grid; grid-template-columns:1.05fr .95fr; gap:30px; align-items:stretch; }
+.shift-card{
+  background:var(--card); border:1px solid var(--card-edge); border-radius:22px; padding:34px 36px;
+  box-shadow:var(--shadow-sm); position:relative; overflow:hidden;
+}
+.shift-card.dark{ background:var(--grad); color:#eef3e3; border:none; }
+.shift-card.dark h3{ color:#fbfdf6; }
+.shift-card .tag{ display:inline-block; font-size:12px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; padding:5px 12px; border-radius:8px; margin-bottom:16px; }
+.tag.then{ background:var(--coral-soft); color:var(--coral); }
+.tag.now{ background:rgba(255,255,255,.16); color:#dff0bf; }
+.shift-card h3{ font-size:27px; margin-bottom:12px; }
+.shift-card p{ font-size:16.5px; line-height:1.6; }
+.shift-card.dark p{ color:#e3eed4; }
+.shift-card ul{ list-style:none; margin-top:16px; }
+.shift-card li{ display:flex; gap:11px; padding:9px 0; border-top:1px solid var(--line-soft); font-size:15.5px; }
+.shift-card.dark li{ border-top:1px solid rgba(255,255,255,.16); color:#e3eed4; }
+.shift-card li .mk{ flex:0 0 auto; font-weight:800; color:var(--green); }
+.shift-card.dark li .mk{ color:var(--leaf-2); }
+.shift-card li.x .mk{ color:var(--coral); }
+.pull{ font-family:var(--serif); font-style:italic; font-size:21px; color:var(--ink); margin-top:24px; line-height:1.4; }
+.shift-card.dark .pull{ color:#fbfdf6; }
+
+/* ============================================================
+   PROOF STATS BAND
+   ============================================================ */
+.proof{ background:var(--green-deep); color:#eef3e3; border-radius:0; position:relative; overflow:hidden; }
+.proof::before{ content:""; position:absolute; inset:0; background:
+  radial-gradient(60% 90% at 90% 10%, rgba(140,198,63,.22) 0%, transparent 55%),
+  radial-gradient(50% 80% at 5% 95%, rgba(86,166,79,.18) 0%, transparent 55%); }
+.proof .wrap{ position:relative; z-index:2; }
+.proof .lead-row{ display:flex; align-items:flex-end; justify-content:space-between; gap:24px; flex-wrap:wrap; margin-bottom:40px; }
+.proof h2{ color:#fbfdf6; font-size:clamp(30px,4.6vw,48px); max-width:16ch; font-weight:600; }
+.proof .tagline{ font-family:var(--serif); font-style:italic; color:#dff0bf; font-size:20px; white-space:nowrap; }
+.proof-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:22px; }
+.pstat{ background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.14); border-radius:18px; padding:28px 24px; }
+.pstat .n{ font-family:var(--serif); font-size:clamp(34px,4.4vw,52px); color:#fff; font-weight:600; line-height:1; letter-spacing:-.02em; }
+.pstat .l{ font-size:14px; color:#cfe3b4; margin-top:12px; line-height:1.4; font-weight:500; }
+
+/* ============================================================
+   INDEX + FILTER
+   ============================================================ */
+.index-head{ display:flex; align-items:flex-end; justify-content:space-between; gap:20px; flex-wrap:wrap; margin-bottom:30px; }
+.filters{ display:flex; flex-wrap:wrap; gap:9px; margin-bottom:8px; }
+.fpill{
+  font-family:var(--sans); font-size:14px; font-weight:600; color:var(--ink-2);
+  background:var(--card); border:1px solid var(--card-edge); padding:9px 16px;
+  border-radius:100px; cursor:pointer; transition:.2s; display:inline-flex; align-items:center; gap:8px;
+}
+.fpill:hover{ border-color:var(--green-2); color:var(--green-deep); }
+.fpill.active{ background:var(--green-deep); color:#f4ecdd; border-color:var(--green-deep); }
+.fpill .ct{ font-size:12px; opacity:.7; font-weight:700; }
+
+/* ============================================================
+   HACK CARDS
+   ============================================================ */
+.hacks{ display:flex; flex-direction:column; gap:20px; }
+.hack{
+  background:var(--card); border:1px solid var(--card-edge); border-radius:20px;
+  box-shadow:var(--shadow-sm); overflow:hidden; transition:transform .35s cubic-bezier(.2,.7,.2,1), box-shadow .35s, opacity .4s;
+  position:relative;
+}
+.hack:hover{ transform:translateY(-4px); box-shadow:var(--shadow); }
+.hack.hide{ display:none; }
+.hack-top{ display:grid; grid-template-columns:auto 1fr auto; gap:22px; align-items:flex-start; padding:30px 32px; cursor:pointer; }
+.hack-num{
+  font-family:var(--serif); font-size:40px; font-weight:600; line-height:1;
+  width:74px; height:74px; flex:0 0 auto; border-radius:16px; display:flex; align-items:center; justify-content:center;
+  background:linear-gradient(150deg, rgba(140,198,63,.2), rgba(60,132,63,.14)); color:var(--green-deep);
+  border:1px solid rgba(60,132,63,.22);
+}
+.hack-meta{ min-width:0; }
+.hack-cats{ display:flex; flex-wrap:wrap; gap:7px; margin-bottom:11px; }
+.cattag{ font-size:11px; font-weight:800; letter-spacing:.08em; text-transform:uppercase; padding:4px 10px; border-radius:7px; background:rgba(40,58,46,.07); color:var(--ink-2); }
+.cattag.alexa{ background:rgba(140,198,63,.18); color:#3c6a1f; }
+.cattag.ppc{ background:rgba(189,139,53,.16); color:var(--gold); }
+.cattag.profit{ background:var(--coral-soft); color:var(--coral); }
+.badge{ font-size:11px; font-weight:800; letter-spacing:.06em; text-transform:uppercase; padding:4px 11px; border-radius:7px; display:inline-flex; align-items:center; gap:5px; }
+.badge.win{ background:linear-gradient(120deg,var(--gold),var(--gold-2)); color:#2c1d05; }
+.badge.run{ background:rgba(60,132,63,.16); color:var(--green-deep); }
+.badge.champ{ background:var(--green-deep); color:#dff0bf; }
+.hack h3{ font-size:25px; line-height:1.12; margin-bottom:7px; }
+.hack .who{ font-size:14.5px; color:var(--body-dim); font-weight:600; }
+.hack .who b{ color:var(--green); font-weight:700; }
+.hack .summary{ font-size:16.5px; color:var(--body); margin-top:14px; line-height:1.6; }
+.hack .summary b{ color:var(--ink); }
+.hack-toggle{
+  flex:0 0 auto; align-self:center; display:flex; align-items:center; gap:8px; white-space:nowrap;
+  font-size:13.5px; font-weight:700; color:var(--green-deep);
+  background:rgba(140,198,63,.14); border:1px solid rgba(60,132,63,.2);
+  padding:10px 15px; border-radius:11px; transition:.2s;
+}
+.hack-top:hover .hack-toggle{ background:rgba(140,198,63,.24); }
+.hack-toggle .chev{ transition:transform .3s; font-size:11px; }
+.hack.open .hack-toggle .chev{ transform:rotate(180deg); }
+.hack-detail{ max-height:0; overflow:hidden; transition:max-height .5s cubic-bezier(.4,0,.2,1); }
+.hack.open .hack-detail{ max-height:1400px; }
+.hack-detail-inner{ padding:4px 32px 32px 128px; }
+@media(max-width:720px){ .hack-detail-inner{ padding:4px 26px 28px; } }
+.detail-block{ border-top:1px solid var(--line); padding-top:22px; }
+.detail-block h4{ font-size:13px; text-transform:uppercase; letter-spacing:.14em; color:var(--green); font-family:var(--sans); font-weight:800; margin-bottom:14px; }
+.steps{ list-style:none; counter-reset:s; }
+.steps li{ counter-increment:s; position:relative; padding:9px 0 9px 40px; border-top:1px solid var(--line-soft); font-size:15.5px; color:var(--body); line-height:1.55; }
+.steps li:first-child{ border-top:none; }
+.steps li::before{ content:counter(s); position:absolute; left:0; top:8px; width:26px; height:26px; border-radius:50%; background:var(--green-deep); color:#f4ecdd; font-family:var(--sans); font-size:13px; font-weight:700; display:flex; align-items:center; justify-content:center; }
+.steps li b{ color:var(--ink); }
+.toolrow{ display:flex; flex-wrap:wrap; gap:8px; margin-top:18px; }
+.tool{ font-size:13px; font-weight:600; color:var(--ink-2); background:var(--paper-3); border:1px solid var(--card-edge); padding:7px 13px; border-radius:9px; }
+.tool b{ color:var(--green-deep); }
+.lens{
+  margin-top:20px; background:linear-gradient(135deg, rgba(140,198,63,.12), rgba(60,132,63,.07));
+  border:1px solid rgba(60,132,63,.2); border-left:4px solid var(--green-2);
+  border-radius:12px; padding:18px 22px;
+}
+.lens .lh{ display:flex; align-items:center; gap:9px; font-size:12px; font-weight:800; letter-spacing:.1em; text-transform:uppercase; color:var(--green-deep); margin-bottom:8px; }
+.lens .lh img{ height:17px; }
+.lens p{ font-size:15px; color:var(--ink-2); line-height:1.55; }
+.lens a{ font-weight:700; border-bottom:1px solid rgba(60,132,63,.4); }
+
+/* metrics inline (Seth playbook table, etc) */
+.mtable{ display:grid; grid-template-columns:1fr auto; gap:0; margin-top:6px; border:1px solid var(--line); border-radius:12px; overflow:hidden; }
+.mtable .r{ display:contents; }
+.mtable .c{ padding:12px 18px; border-top:1px solid var(--line-soft); font-size:15px; }
+.mtable .r:first-child .c{ border-top:none; }
+.mtable .c.k{ color:var(--ink-2); font-weight:600; }
+.mtable .c.v{ text-align:right; font-family:var(--serif); font-weight:600; color:var(--green-deep); font-size:17px; }
+
+/* SEO vs AEO toggle */
+.toggle-wrap{ margin-top:8px; }
+.toggle-tabs{ display:inline-flex; background:var(--paper-3); border:1px solid var(--card-edge); border-radius:11px; padding:4px; gap:4px; }
+.ttab{ font-family:var(--sans); font-size:14px; font-weight:700; color:var(--ink-2); padding:9px 20px; border-radius:8px; cursor:pointer; transition:.2s; border:none; background:transparent; }
+.ttab.active{ background:var(--green-deep); color:#f4ecdd; }
+.tpanel{ display:none; margin-top:18px; animation:fade .35s ease; }
+.tpanel.active{ display:block; }
+@keyframes fade{ from{ opacity:0; transform:translateY(8px);} to{ opacity:1; transform:none;} }
+
+/* ============================================================
+   CASE STUDY BANDS
+   ============================================================ */
+.case-band{ margin:26px 0; }
+.case-strip{
+  display:grid; grid-template-columns:auto 1fr auto; gap:26px; align-items:center;
+  background:var(--grad); color:#eef3e3; border-radius:20px; padding:28px 34px; box-shadow:var(--shadow);
+  position:relative; overflow:hidden;
+}
+.case-strip::after{ content:""; position:absolute; right:-30px; bottom:-50px; width:200px; height:200px; border-radius:50%; background:rgba(255,255,255,.06); }
+.case-strip .cs-stat{ position:relative; z-index:2; }
+.case-strip .cs-stat .n{ font-family:var(--serif); font-size:clamp(40px,6vw,62px); font-weight:600; line-height:.95; color:#fff; }
+.case-strip .cs-stat .n small{ font-size:.45em; font-weight:600; opacity:.85; }
+.case-strip .cs-body{ position:relative; z-index:2; }
+.case-strip .cs-body .brand{ font-family:var(--serif); font-size:21px; color:#fbfdf6; font-weight:600; }
+.case-strip .cs-body .desc{ font-size:15px; color:#dff0bf; margin-top:5px; }
+.case-strip .cs-tag{ position:relative; z-index:2; font-size:12px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; color:#cfe3b4; border:1px solid rgba(255,255,255,.25); padding:7px 13px; border-radius:100px; white-space:nowrap; }
+
+/* multi case grid */
+.case-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:18px; }
+.ccard{ background:var(--card); border:1px solid var(--card-edge); border-radius:16px; padding:24px 22px; box-shadow:var(--shadow-sm); transition:transform .3s; }
+.ccard:hover{ transform:translateY(-4px); }
+.ccard .n{ font-family:var(--serif); font-size:34px; font-weight:600; color:var(--green-deep); line-height:1; }
+.ccard .b{ font-size:15px; font-weight:700; color:var(--ink); margin-top:10px; }
+.ccard .d{ font-size:13.5px; color:var(--body-dim); margin-top:3px; }
+
+/* ============================================================
+   CTA BANDS
+   ============================================================ */
+.cta-band{
+  background:var(--card); border:1px solid var(--card-edge); border-radius:24px;
+  padding:48px 50px; box-shadow:var(--shadow-sm); display:grid; grid-template-columns:1fr auto;
+  gap:30px; align-items:center; position:relative; overflow:hidden;
+}
+.cta-band::before{ content:""; position:absolute; right:-40px; top:-40px; width:220px; height:220px; border-radius:50%; background:radial-gradient(circle, rgba(140,198,63,.18), transparent 70%); }
+.cta-band .ct-txt{ position:relative; z-index:2; }
+.cta-band .kicker{ color:var(--green); font-size:12.5px; font-weight:800; letter-spacing:.18em; text-transform:uppercase; margin-bottom:12px; }
+.cta-band h3{ font-size:clamp(26px,3.4vw,38px); max-width:20ch; font-weight:600; }
+.cta-band p{ font-size:16.5px; color:var(--body); margin-top:12px; max-width:52ch; }
+.cta-band .ct-act{ position:relative; z-index:2; }
+
+/* final CTA */
+.final{ background:var(--grad); color:#eef3e3; border-top-left-radius:40px; border-top-right-radius:40px; position:relative; overflow:hidden; }
+.final::after{ content:""; position:absolute; inset:0; background:radial-gradient(50% 70% at 88% 10%, rgba(255,255,255,.12) 0%, transparent 55%); pointer-events:none; }
+.final .wrap{ position:relative; z-index:2; text-align:center; }
+.final .mark{ width:64px; margin:0 auto 26px; filter:drop-shadow(0 10px 26px rgba(10,30,16,.4)); }
+.final h2{ color:#fbfdf6; font-size:clamp(34px,5.6vw,60px); max-width:18ch; margin:0 auto; font-weight:600; }
+.final h2 .it{ font-style:italic; color:#dff0bf; }
+.final p{ font-size:19px; color:#e3eed4; max-width:56ch; margin:24px auto 0; line-height:1.55; }
+.final .fcta{ margin-top:38px; display:flex; gap:14px; justify-content:center; flex-wrap:wrap; }
+.final .micro{ margin-top:26px; font-size:13.5px; color:#cfe3b4; letter-spacing:.02em; }
+
+/* how-you-got-this card */
+.gotit{ margin-top:48px; background:rgba(255,255,255,.07); border:1px solid rgba(255,255,255,.18); border-radius:18px; padding:30px 34px; text-align:left; max-width:640px; margin-left:auto; margin-right:auto; }
+.gotit h4{ color:#fbfdf6; font-size:18px; margin-bottom:14px; font-family:var(--sans); font-weight:800; letter-spacing:.02em; }
+.gotit ol{ list-style:none; counter-reset:g; }
+.gotit li{ counter-increment:g; position:relative; padding:8px 0 8px 38px; font-size:15px; color:#e3eed4; }
+.gotit li::before{ content:counter(g); position:absolute; left:0; top:7px; width:24px; height:24px; border-radius:50%; background:#f4ecdd; color:var(--green-deep); font-weight:800; font-size:12px; display:flex; align-items:center; justify-content:center; }
+.gotit li b{ color:#fff; }
+
+/* footer */
+.foot{ background:var(--green-deep); color:#bcd3a8; padding:40px 0; }
+.foot .wrap{ display:flex; align-items:center; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+.foot img{ height:34px; }
+.foot .links{ display:flex; gap:20px; flex-wrap:wrap; }
+.foot a{ color:#dff0bf; font-size:14px; font-weight:600; }
+.foot a:hover{ color:#fff; }
+.foot .fine{ font-size:13px; color:#8fb079; width:100%; border-top:1px solid rgba(255,255,255,.12); padding-top:20px; margin-top:6px; }
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+@media(max-width:880px){
+  .topnav nav{ display:none; }
+  .hero-stats{ grid-template-columns:repeat(2,1fr); }
+  .hero-stats .s:nth-child(2){ border-right:none; }
+  .shift-grid{ grid-template-columns:1fr; }
+  .proof-grid{ grid-template-columns:repeat(2,1fr); }
+  .case-grid{ grid-template-columns:repeat(2,1fr); }
+  .case-strip{ grid-template-columns:1fr; text-align:left; gap:14px; }
+  .case-strip .cs-tag{ justify-self:start; }
+  .cta-band{ grid-template-columns:1fr; }
+}
+@media(max-width:560px){
+  body{ font-size:17px; }
+  .wrap{ padding:0 20px; }
+  section{ padding:62px 0; }
+  .hero{ padding:128px 0 80px; }
+  .hack-top{ grid-template-columns:1fr; gap:14px; padding:24px; }
+  .hack-num{ width:58px; height:58px; font-size:30px; }
+  .hack-toggle{ justify-content:center; }
+  .hero-stats{ grid-template-columns:1fr; }
+  .hero-stats .s{ border-right:none; border-bottom:1px solid rgba(255,255,255,.14); }
+  .proof-grid{ grid-template-columns:1fr; }
+  .case-grid{ grid-template-columns:1fr; }
+}
+
+/* ============================================================
+   PRINT / PDF
+   ============================================================ */
+@media print{
+  :root{ --paper:#fff; }
+  body{ background:#fff !important; font-size:12px; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+  .topnav,.progress-bar,.scroll-hint,.btn-print,.hack-toggle,.nav-cta{ display:none !important; }
+  section{ padding:30px 0; }
+  .reveal{ opacity:1 !important; transform:none !important; }
+  .hero{ padding:40px 0; border-radius:0; box-shadow:none; }
+  .hack-detail{ max-height:none !important; overflow:visible !important; }
+  .hack{ break-inside:avoid; box-shadow:none; border:1px solid #ccc; }
+  .hack-detail-inner{ padding-left:32px; }
+  .tpanel{ display:block !important; }
+  .case-strip,.final,.proof,.shift-card.dark,.hero{ -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+}
+.body-locked{ overflow:hidden; }
+</style>
+</head>
+<body>
+
+<div class="progress-bar" id="progress"></div>
+
+<!-- ===================== NAV ===================== -->
+<header class="topnav">
+  <a class="brand" href="#top"><img src="assets/canopy-logo.png" alt="Canopy Management" /></a>
+  <nav>
+    <a href="#shift">The Shift</a>
+    <a href="#index">The 18 Hacks</a>
+    <a href="#proof">Proof</a>
+    <a href="#work">Work With Us</a>
+  </nav>
+  <div class="nav-cta">
+    <button class="btn-print" onclick="savePDF()">Save as PDF</button>
+    <a class="btn-call" href="https://canopymanagement.com/contact-us/" target="_blank" rel="noopener">Book a Call</a>
+  </div>
+</header>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="top">
+  <img class="mark-wm" src="assets/canopy-mark.png" alt="" aria-hidden="true" />
+  <div class="wrap">
+    <img class="mark reveal" src="assets/canopy-mark.png" alt="Canopy mark" />
+    <div class="eyebrow reveal d1"><span class="rule"></span> The Operator's Field Guide · 2026</div>
+    <h1 class="reveal d1">18 Amazon Hacks <span class="it">from the people who actually run the accounts.</span></h1>
+    <p class="lead reveal d2">Eighteen Amazon operators and agency founders got on one livestream and each gave away their single best hack. Five minutes each. No theory. We took the notes, pressure-tested the plays, and turned the whole thing into one field guide for serious sellers. <b>Here is all of it.</b></p>
+    <div class="meta-row reveal d2">
+      <span class="chip"><span class="dot"></span> 18 live operators</span>
+      <span class="chip"><span class="dot"></span> 2 hours, zero fluff</span>
+      <span class="chip"><span class="dot"></span> Free tools + exact steps</span>
+      <span class="chip"><span class="dot"></span> Curated by Canopy Management</span>
+    </div>
+    <div class="hero-cta reveal d3">
+      <a class="btn-lg btn-cream" href="#index">Jump to the 18 hacks <span class="arr">→</span></a>
+      <a class="btn-lg btn-ghost" href="https://canopymanagement.com/contact-us/" target="_blank" rel="noopener">Have us run them for you</a>
+    </div>
+    <div class="hero-stats reveal d3">
+      <div class="s"><div class="n" data-count="3.2" data-suffix="B+" data-prefix="$" data-dec="1">$0</div><div class="l">Revenue managed by Canopy</div></div>
+      <div class="s"><div class="n" data-count="1000" data-suffix="+">0</div><div class="l">Brands scaled</div></div>
+      <div class="s"><div class="n" data-count="99.1" data-suffix="%" data-dec="1">0</div><div class="l">Partner retention</div></div>
+      <div class="s"><div class="n" data-count="84" data-suffix="%">0</div><div class="l">Avg. YoY profit growth</div></div>
+    </div>
+    <div class="scroll-hint reveal d4">Start reading <span class="arrow">↓</span></div>
+  </div>
+</section>
+
+<!-- ===================== THE SHIFT ===================== -->
+<section id="shift">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker"><span class="num">01</span> The signal under all 18 hacks</div>
+      <h2>Amazon quietly replaced search with a shopping assistant.</h2>
+      <p class="sub">Hack after hack circled the same shift: Rufus is now <b>Alexa for shopping</b>, powered by Amazon's Cosmo brain. Buyers are starting to ask instead of type. Keyword stuffing is dying. Use cases, facts, and clean data win. The operators who optimize for the assistant this year will own the recommendation slot for the next twelve months.</p>
+    </div>
+    <div class="shift-grid">
+      <div class="shift-card reveal d1">
+        <span class="tag then">The old game · keywords</span>
+        <h3>Stuff the listing, win the search box</h3>
+        <p>For a decade, ranking meant cramming the title and back end with every keyword you could find, then buying the auction on top of it.</p>
+        <ul>
+          <li class="x"><span class="mk">✕</span> Title is king, everything else is filler</li>
+          <li class="x"><span class="mk">✕</span> More keywords = more visibility</li>
+          <li class="x"><span class="mk">✕</span> Pay the auction again every time someone searches your own brand</li>
+        </ul>
+      </div>
+      <div class="shift-card dark reveal d2">
+        <span class="tag now">The new game · answers</span>
+        <h3>Feed the brain, win the recommendation</h3>
+        <p>Alexa scrapes facts and real use cases, then recommends one product. You win by answering the question a shopper is actually asking.</p>
+        <ul>
+          <li><span class="mk">→</span> <b>Bullet points</b> and A+ FAQs become your top ranking levers</li>
+          <li><span class="mk">→</span> Plain-language use cases beat keyword density</li>
+          <li><span class="mk">→</span> Amazon Choice, review velocity, and stock consistency decide who gets recommended</li>
+        </ul>
+        <p class="pull">"If the driver doesn't know what street your product is on, they will never find your house."</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PROOF ===================== -->
+<section class="proof" id="proof">
+  <div class="wrap">
+    <div class="lead-row reveal">
+      <h2>Why take the curation from us?</h2>
+      <div class="tagline">Results focused. Performance based.</div>
+    </div>
+    <div class="proof-grid">
+      <div class="pstat reveal d1"><div class="n" data-count="3.21" data-prefix="$" data-suffix="B" data-dec="2">$0</div><div class="l">Total revenue managed across Amazon, Walmart &amp; Shopify</div></div>
+      <div class="pstat reveal d2"><div class="n" data-count="1000" data-suffix="+">0</div><div class="l">Brands scaled, from $50K/mo to nine figures</div></div>
+      <div class="pstat reveal d3"><div class="n" data-count="99.1" data-suffix="%" data-dec="1">0</div><div class="l">Partner retention rate</div></div>
+      <div class="pstat reveal d4"><div class="n">#325</div><div class="l">Inc. 500 fastest-growing company in America</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== INDEX + HACKS ===================== -->
+<section id="index">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker"><span class="num">02</span> The playbook</div>
+      <h2>The 18 hacks, every step, every tool.</h2>
+      <p class="sub">Tap any hack to expand the exact steps and the free tools each operator used. Filter by what you need today.</p>
+    </div>
+
+    <div class="filters reveal d1" id="filters">
+      <button class="fpill active" data-filter="all">All <span class="ct">18</span></button>
+      <button class="fpill" data-filter="alexa">Alexa &amp; AEO <span class="ct">4</span></button>
+      <button class="fpill" data-filter="creative">AI &amp; Creative <span class="ct">3</span></button>
+      <button class="fpill" data-filter="ppc">PPC &amp; Launch <span class="ct">3</span></button>
+      <button class="fpill" data-filter="automation">Automation <span class="ct">4</span></button>
+      <button class="fpill" data-filter="profit">Profit &amp; Data <span class="ct">2</span></button>
+      <button class="fpill" data-filter="offamazon">Off-Amazon <span class="ct">2</span></button>
+    </div>
+
+    <div class="hacks" id="hacks">
+
+      <!-- HACK 1 -->
+      <article class="hack reveal" data-cat="profit">
+        <div class="hack-top" onclick="toggleHack(this)">
+          <div class="hack-num">01</div>
+          <div class="hack-meta">
+            <div class="hack-cats"><span class="cattag profit">Profit &amp; Data</span></div>
+            <h3>The free data goldmine Amazon just unlocked</h3>
+            <div class="who"><b>Alexander Kolov</b> · eNavigator (Amazon Ads)</div>
+            <p class="summary">Amazon quietly made its premium data sets free through <b>Dec 31, 2026</b>. Amazon Insights ran $100/mo; Retail Purchases ran $500/mo. Use them in Amazon Marketing Cloud to see the <b>~12% of sales your ads create but never get credit for</b> (purchases that land outside the 7-day Sponsored Products / 14-day Sponsored Brands attribution window).</p>
+          </div>
+          <div class="hack-toggle">How to run it <span class="chev">▾</span></div>
+        </div>
+        <div class="hack-detail"><div class="hack-detail-inner"><div class="detail-block">
+          <h4>How to run it</h4>
+          <ol class="steps">
+            <li>Turn on <b>Amazon Insights</b> and <b>Retail Purchases</b> inside Amazon Marketing Cloud (free until 12/31/26).</li>
+            <li>For each ASIN, split sales into three buckets: <b>organic</b>, <b>in-window ad-attributed</b>, and <b>out-of-window ad-influenced</b>.</li>
+            <li>Stop pausing "50-60% ACoS" campaigns on instinct. Many are the entry gateway that drives a purchase one to two weeks later.</li>
+            <li>Raise targets on the campaigns feeding those delayed conversions instead of cutting them.</li>
+          </ol>
+          <div class="toolrow"><span class="tool"><b>Amazon Marketing Cloud</b> (free)</span><span class="tool">Amazon Insights</span><span class="tool">A cloud workspace for the dashboard</span></div>
+          <div class="lens"><div class="lh"><img src="assets/canopy-mark.png" alt="" /> The Canopy lens</div><p>This is exactly the kind of hidden-attribution work our DSP and ads team lives in. For one cosmetics brand it surfaced enough mid-funnel impact to justify scaling DSP to <b>21.6M impressions</b> and a <b>27% lift in conversion rate</b>. <a href="https://canopymanagement.com/contact-us/" target="_blank" rel="noopener">See what your AMC data is hiding →</a></p></div>
+        </div></div></div>
+      </article>
+
+      <!-- HACK 2 (WINNER) -->
+      <article class="hack reveal" data-cat="creative">
+        <div class="hack-top" onclick="toggleHack(this)">
+          <div class="hack-num">02</div>
+          <div class="hack-meta">
+            <div class="hack-cats"><span class="cattag">AI &amp; Creative</span><span class="badge win">★ Voted #1 hack</span></div>
+            <h3>Photoshoot-grade creative from one plain prompt</h3>
+            <div class="who"><b>Sonal Darpuriya &amp; Manal Dubey</b> · Seller Drive Global</div>
+            <p class="summary">Amazon's <b>free Creative Studio</b> (Ads console → creative tools) turns a single basic prompt into professional lifestyle images <i>and</i> full Sponsored Brand videos. The prompt that won the whole event was simply: "create a lifestyle image for the PDP page for these napkins." No art direction, no budget, results in minutes.</p>
+          </div>
+          <div class="hack-toggle">How to run it <span class="chev">▾</span></div>
+        </div>
+        <div class="hack-detail"><div class="hack-detail-inner"><div class="detail-block">
+          <h4>How to run it</h4>
+          <ol class="steps">
+            <li><b>Images:</b> Ads console → Creative tools. Drop in your ASIN + one plain prompt ("create a lifestyle image for the PDP page"). Generate indoor and outdoor variants in 10-15 minutes.</li>
+            <li><b>Video:</b> Prompt it: "using the attached images, create a Sponsored Brand video for [ASIN], pull features from the PDP and competitors, add calm background music."</li>
+            <li>Pick 4 generated stills → approve the auto storyboard → add or edit the text overlays → hit animate.</li>
+            <li>Ship it. Total cost: <b>$0</b>. Total time: 20-30 minutes versus a full photo shoot.</li>
+          </ol>
+          <div class="toolrow"><span class="tool"><b>Amazon Creative Studio</b> (free)</span><span class="tool">In the Ads console</span><span class="tool">Your ASIN + 1 prompt</span></div>
+          <div class="lens"><div class="lh"><img src="assets/canopy-mark.png" alt="" /> The Canopy lens</div><p>Design is the click. If the image is weak, no amount of PPC saves it. Our creative team pairs this kind of AI speed with conversion-tested art direction. <a href="https://canopymanagement.com/contact-us/" target="_blank" rel="noopener">Get a creative audit of your listings →</a></p></div>
+        </div></div></div>
+      </article>
+
+      <!-- CASE BAND A -->
+      <div class="case-band reveal">
+        <div class="case-strip">
+          <div class="cs-stat"><div class="n">3<small>x</small></div></div>
+          <div class="cs-body"><div class="brand">SNOW Cosmetics</div><div class="desc">3x total ROAS with 62% new-to-brand sales after a full creative + DSP rebuild.</div></div>
+          <div class="cs-tag">Canopy case study</div>
+        </div>
+      </div>
+
+      <!-- HACK 3 -->
+      <article class="hack reveal" data-cat="automation">
+        <div class="hack-top" onclick="toggleHack(this)">
+          <div class="hack-num">03</div>
+          <div class="hack-meta">
+            <div class="hack-cats"><span class="cattag">Automation</span></div>
+            <h3>List on a new marketplace in 30 seconds</h3>
+            <div class="who"><b>Srini Mammillapalli</b> · Listora AI</div>
+            <p class="summary">Import any ASIN(s) from Amazon or eBay and one click rewrites titles, bullets, descriptions, and back-end keywords to each marketplace's own guidelines. Speak your listing in any language; AI vision reads your photos and auto-fills color, material, and dimensions.</p>
+          </div>
+          <div class="hack-toggle">How to run it <span class="chev">▾</span></div>
+        </div>
+        <div class="hack-detail"><div class="hack-detail-inner"><div class="detail-block">
+          <h4>How to run it</h4>
+          <ol class="steps">
+            <li>Paste 1 to 100 ASINs from your existing channel → import. It pulls details, images, and pricing.</li>
+            <li>One click rewrites all content to Walmart / Amazon / eBay guidelines.</li>
+            <li>Dictate a new listing in English, Hindi, Spanish, anything; it transcribes, translates, and structures it.</li>
+            <li>Review and submit one product or 100 in a single feed. New listing in ~30-45s; cross-marketplace import in ~15-30s.</li>
+          </ol>
+          <div class="toolrow"><span class="tool">Multi-channel listing tool</span><span class="tool">AI vision attribute fill</span><span class="tool">Voice-to-listing</span></div>
+          <div class="lens"><div class="lh"><img src="assets/canopy-mark.png" alt="" /> The Canopy lens</div><p>Going multi-channel is the 2026 margin play, but a bad cross-post tanks your rank on the new platform. We manage Walmart and Shopify expansion end to end so the move actually lifts profit. <a href="https://canopymanagement.com/contact-us/" target="_blank" rel="noopener">Plan your channel expansion →</a></p></div>
+        </div></div></div>
+      </article>
+
+      <!-- HACK 4 -->
+      <article class="hack reveal" data-cat="automation">
+        <div class="hack-top" onclick="toggleHack(this)">
+          <div class="hack-num">04</div>
+          <div class="hack-meta">
+            <div class="hack-cats"><span class="cattag">Automation</span></div>
+            <h3>Defend the Buy Box on autopilot</h3>
+            <div class="who"><b>Srini Mammillapalli</b> · Listora AI</div>
+            <p class="summary"><b>82% of Amazon sales</b> go through the Buy Box. Monitor it on Amazon and Walmart around the clock; the moment you lose it, get pinged and reprice automatically (match, beat by a cent / dollar / percent, or auto-raise to grow margin while you keep winning). Runs every 5-15 minutes, even while you sleep.</p>
+          </div>
+          <div class="hack-toggle">How to run it <span class="chev">▾</span></div>
+        </div>
+        <div class="hack-detail"><div class="hack-detail-inner"><div class="detail-block">
+          <h4>How to run it</h4>
+          <ol class="steps">
+            <li>Set your repricer rules once: match the winner, beat by a set amount, or auto-raise when you already own the box.</li>
+            <li>Add the "wait until Amazon runs out of stock, then start repricing" rule for when Amazon itself is the competition.</li>
+            <li>Turn on inventory sync across Amazon, Walmart, and eBay so stock adjusts automatically.</li>
+            <li>Let it run on a 5-15 minute loop overnight and check the log in the morning.</li>
+          </ol>
+          <div class="toolrow"><span class="tool">Buy Box monitor</span><span class="tool">Dynamic repricer</span><span class="tool">Cross-channel inventory sync</span></div>
+        </div></div></div>
+      </article>
+
+      <!-- HACK 5 -->
+      <article class="hack reveal" data-cat="ppc">
+        <div class="hack-top" onclick="toggleHack(this)">
+          <div class="hack-num">05</div>
+          <div class="hack-meta">
+            <div class="hack-cats"><span class="cattag ppc">PPC &amp; Launch</span></div>
+            <h3>The first-mover keyword nobody is bidding right</h3>
+            <div class="who"><b>Stephanie Richter</b> · Ad-Expert</div>
+            <p class="summary">Find keywords where your <b>click share is higher than your impression share</b>. That means shoppers pick you whenever they see you, you are just under-exposed. Spending more there is almost free growth.</p>
+          </div>
+          <div class="hack-toggle">How to run it <span class="chev">▾</span></div>
+        </div>
+        <div class="hack-detail"><div class="hack-detail-inner"><div class="detail-block">
+          <h4>How to run it</h4>
+          <ol class="steps">
+            <li>Seller Central → Reports → <b>Brand Analytics</b> → Search Query Performance report.</li>
+            <li>Flag every term where your click share &gt; impression share. That gap is untapped demand.</li>
+            <li>Pull the exact same window from last year's peak season and isolate the keywords that carried it.</li>
+            <li>Eight weeks before competitors move, lift those terms into a fresh exact-match campaign and raise CPC manually (or automate it).</li>
+            <li>Final filter: if conversion rate beats click share too, that is your highest-confidence keyword. Pour budget there.</li>
+          </ol>
+          <div class="toolrow"><span class="tool"><b>Brand Analytics</b> (free in Seller Central)</span><span class="tool">Search Query Performance</span></div>
+          <div class="lens"><div class="lh"><img src="assets/canopy-mark.png" alt="" /> The Canopy lens</div><p>This is bread-and-butter for our PPC team. For 4KOR Fitness, finding the right keywords and cutting waste meant <b>137% more sales at a 79% lower ACoS</b>. <a href="https://canopymanagement.com/contact-us/" target="_blank" rel="noopener">Get a free PPC audit →</a></p></div>
+        </div></div></div>
+      </article>
+
+      <!-- HACK 6 -->
+      <article class="hack reveal" data-cat="creative">
+        <div class="hack-top" onclick="toggleHack(this)">
+          <div class="hack-num">06</div>
+          <div class="hack-meta">
+            <div class="hack-cats"><span class="cattag">AI &amp; Creative</span></div>
+            <h3>A+ content in one click, grounded in your reviews</h3>
+            <div class="who"><b>Monte De Say</b> · Pixie</div>
+            <p class="summary">Paste an ASIN or product photo and generate full A+ content plus premium mobile modules in a couple of minutes, built from your actual review themes. No Canva, no prompt-wrangling, one button.</p>
+          </div>
+          <div class="hack-toggle">How to run it <span class="chev">▾</span></div>
+        </div>
+        <div class="hack-detail"><div class="hack-detail-inner"><div class="detail-block">
+          <h4>How to run it</h4>
+          <ol class="steps">
+            <li>Paste your ASIN or a product photo. Click "add A+ content."</li>
+            <li>Generate it as one flowing visual, or as individual modules when you want module-level control.</li>
+            <li>Use spot-edit to change a single element (and nothing else) with a quick draw-on selection.</li>
+            <li>"Convert to layers" to export a layered file into Canva, Figma, or Illustrator for final polish.</li>
+          </ol>
+          <div class="toolrow"><span class="tool">AI listing designer</span><span class="tool">Review-driven copy</span><span class="tool">Layered export</span></div>
+        </div></div></div>
+      </article>
+
+      <!-- HACK 7 -->
+      <article class="hack reveal" data-cat="creative">
+        <div class="hack-top" onclick="toggleHack(this)">
+          <div class="hack-num">07</div>
+          <div class="hack-meta">
+            <div class="hack-cats"><span class="cattag">AI &amp; Creative</span></div>
+            <h3>The "factory": design your whole catalog overnight</h3>
+            <div class="who"><b>Monte De Say</b> · Pixie</div>
+            <p class="summary">Build one master set of visuals, then scale it across the entire catalog. Roughly <b>50 listings in 20 minutes with zero prompts</b>; flavors, ingredients, and colors swap automatically. One-click Sponsored Products video, sized to spec with no sound or words, is built in.</p>
+          </div>
+          <div class="hack-toggle">How to run it <span class="chev">▾</span></div>
+        </div>
+        <div class="hack-detail"><div class="hack-detail-inner"><div class="detail-block">
+          <h4>How to run it</h4>
+          <ol class="steps">
+            <li>Perfect one "master" listing's visuals for a hero product.</li>
+            <li>Run the factory to propagate that look across every variation; the engine swaps the product-specific elements for you.</li>
+            <li>Generate compliant Sponsored Products videos in one click (correct size, duration, no sound, no on-screen words).</li>
+            <li>Review the batch instead of designing each listing by hand.</li>
+          </ol>
+          <div class="toolrow"><span class="tool">Catalog-scale generation</span><span class="tool">1-click SP video</span></div>
+          <div class="lens"><div class="lh"><img src="assets/canopy-mark.png" alt="" /> The Canopy lens</div><p>Scaling creative across a deep catalog is where most brands stall. We combine tools like this with brand-consistent design systems so 500 listings still look like one brand. <a href="https://canopymanagement.com/contact-us/" target="_blank" rel="noopener">Talk to our creative team →</a></p></div>
+        </div></div></div>
+      </article>
+
+      <!-- HACK 8 -->
+      <article class="hack reveal" data-cat="profit">
+        <div class="hack-top" onclick="toggleHack(this)">
+          <div class="hack-num">08</div>
+          <div class="hack-meta">
+            <div class="hack-cats"><span class="cattag profit">Profit &amp; Data</span></div>
+            <h3>The 5-click audit that finds the SKUs bleeding you out</h3>
+            <div class="who"><b>Amanda Perau</b> · BeProfit</div>
+            <p class="summary">Revenue is a vanity metric. Some of your "winners" are negative after FBA fees, returns, and ad spend, you are paying Amazon to sell them. This manual audit finds them with <b>zero tools</b> at the SKU level.</p>
+          </div>
+          <div class="hack-toggle">How to run it <span class="chev">▾</span></div>
+        </div>
+        <div class="hack-detail"><div class="hack-detail-inner"><div class="detail-block">
+          <h4>The five clicks</h4>
+          <ol class="steps">
+            <li>Seller Central → Reports → Business Reports → <b>Detail Page Sales &amp; Traffic by Child ASIN</b> → export (revenue, sessions, CVR per SKU).</li>
+            <li>Reports → Fulfillment → <b>Fee Preview</b> → export (FBA fees per unit).</li>
+            <li>Advertising console → filter by ASIN → export (ad spend / ACoS per SKU).</li>
+            <li>In a spreadsheet, build one formula: <b>Revenue − COGS − FBA fees − Ad spend = net profit per unit</b>.</li>
+            <li>Sort net profit low → high. The top of that list is your kill-or-fix list, the "murder suspects."</li>
+          </ol>
+          <div class="toolrow"><span class="tool">Seller Central reports (free)</span><span class="tool">A spreadsheet</span><span class="tool">~2 hrs manual · 30s with a tool</span></div>
+          <div class="lens"><div class="lh"><img src="assets/canopy-mark.png" alt="" /> The Canopy lens</div><p>Knowing true SKU-level profit is the foundation of our revenue-recovery work. For Bag Nation it meant a <b>127% profit increase in under 90 days</b>. <a href="https://canopymanagement.com/contact-us/" target="_blank" rel="noopener">Find your profit leaks →</a></p></div>
+        </div></div></div>
+      </article>
+
+      <!-- CASE BAND B -->
+      <div class="case-band reveal">
+        <div class="case-strip">
+          <div class="cs-stat"><div class="n">+162<small>%</small></div></div>
+          <div class="cs-body"><div class="brand">Baker's Dozen</div><div class="desc">162% sales growth with an 80% ACoS reduction, in under 90 days.</div></div>
+          <div class="cs-tag">Canopy case study</div>
+        </div>
+      </div>
+
+      <!-- HACK 9 -->
+      <article class="hack reveal" data-cat="automation">
+        <div class="hack-top" onclick="toggleHack(this)">
+          <div class="hack-num">09</div>
+          <div class="hack-meta">
+            <div class="hack-cats"><span class="cattag">Automation</span></div>
+            <h3>A 90-second AI customer-service agent</h3>
+            <div class="who"><b>Dave Bryant</b> · Solid Commerce</div>
+            <p class="summary">An AI auto-reply that drafts buyer responses using <b>real-time</b> carrier, order, listing, and policy data across every channel, at 88-93% confidence. Your team stops hopping between systems to answer "where's my order" and "do you ship to Canada."</p>
+          </div>
+          <div class="hack-toggle">How to run it <span class="chev">▾</span></div>
+        </div>
+        <div class="hack-detail"><div class="hack-detail-inner"><div class="detail-block">
+          <h4>How to run it</h4>
+          <ol class="steps">
+            <li>Pull every channel's messages (Amazon, eBay, Shopify, SMTP email) into one inbox.</li>
+            <li>Open a message; the AI has already drafted a reply with live tracking, return policy, and listing facts.</li>
+            <li>Check the confidence score (commonly 88-93%), add a personal touch if you want, and send.</li>
+            <li>Response-time metrics improve without adding headcount.</li>
+          </ol>
+          <div class="toolrow"><span class="tool">Auto-reply (code <b>Nick Hack</b>, free month)</span><span class="tool">Live carrier + order data</span></div>
+        </div></div></div>
+      </article>
+
+      <!-- HACK 10 -->
+      <article class="hack reveal" data-cat="ppc">
+        <div class="hack-top" onclick="toggleHack(this)">
+          <div class="hack-num">10</div>
+          <div class="hack-meta">
+            <div class="hack-cats"><span class="cattag ppc">PPC &amp; Launch</span><span class="badge run">New ad type</span></div>
+            <h3>Reserved Share of Voice: lock your brand search at a fixed price</h3>
+            <div class="who"><b>Jay Vintroumia</b> · Embrace Commerce</div>
+            <p class="summary">A Sponsored Brand goal that lets you <b>reserve your branded search at a fixed price</b>, no auction, for 14 to 90 days, and own 99%+ share of voice. On mobile it takes 60%+ of top-of-search. It plugs the leak where your Meta and TikTok demand searches your brand on Amazon and you re-pay at auction.</p>
+          </div>
+          <div class="hack-toggle">How to run it <span class="chev">▾</span></div>
+        </div>
+        <div class="hack-detail"><div class="hack-detail-inner"><div class="detail-block">
+          <h4>How to run it</h4>
+          <ol class="steps">
+            <li>Reserve Sponsored Brand flights on your branded terms around launches, Prime Day, or any big off-site push (lock the 90-day window to lock the price).</li>
+            <li>Use <b>video</b> over image; it has been outperforming for share-of-voice units.</li>
+            <li>Decide per category (sometimes per subcategory) whether to also hold the top Sponsored Products slot, or release it if your SB video + organic already absorb the intent.</li>
+            <li>Result for one cohort: ~30% lower brand-defense cost, freeing budget to reinvest or bank.</li>
+          </ol>
+          <div class="toolrow"><span class="tool">Sponsored Brands · Reserved Share of Voice</span><span class="tool">Fixed price, no bidding</span></div>
+          <div class="lens"><div class="lh"><img src="assets/canopy-mark.png" alt="" /> The Canopy lens</div><p>This is the tool that finally makes aggressive off-Amazon scaling safe, every dollar of demand you create lands on your shelf, not a competitor's. We build full-funnel strategies around exactly this. <a href="https://canopymanagement.com/contact-us/" target="_blank" rel="noopener">Build your full-funnel plan →</a></p></div>
+        </div></div></div>
+      </article>
+
+      <!-- MID CTA -->
+      <div class="case-band reveal">
+        <div class="cta-band">
+          <div class="ct-txt">
+            <div class="kicker">Halfway through the playbook</div>
+            <h3>These hacks work. Running all 18 well is the hard part.</h3>
+            <p>Canopy is the team behind 1,000+ brands and $3.2B in managed revenue. If you would rather have operators run these plays than DIY them on a Sunday afternoon, let's talk.</p>
+          </div>
+          <div class="ct-act"><a class="btn-lg btn-cream" style="background:var(--green-deep);color:#f4ecdd" href="https://canopymanagement.com/contact-us/" target="_blank" rel="noopener">Book a free strategy call <span class="arr">→</span></a></div>
+        </div>
+      </div>
+
+      <!-- HACK 11 -->
+      <article class="hack reveal" data-cat="automation">
+        <div class="hack-top" onclick="toggleHack(this)">
+          <div class="hack-num">11</div>
+          <div class="hack-meta">
+            <div class="hack-cats"><span class="cattag">Automation</span></div>
+            <h3>A non-coder built an AI agent that fixes her site at 2am</h3>
+            <div class="who"><b>Yana Krekic</b> · Seller Lingo</div>
+            <p class="summary">With Claude and VS Code (~600 lines, <b>zero coding background</b>), she built "Watchtower," an agent that crawls her site nightly, finds broken links, missing SEO tags, outages, and SSL issues, auto-fixes what it safely can, and emails her only for the high-risk calls.</p>
+          </div>
+          <div class="hack-toggle">How to run it <span class="chev">▾</span></div>
+        </div>
+        <div class="hack-detail"><div class="hack-detail-inner"><div class="detail-block">
+          <h4>How to run it</h4>
+          <ol class="steps">
+            <li>Send each page's HTML to Claude with a <b>specific</b> system prompt, not "is this site good?" but "are the CTAs vague? is the headline keyword buried? is the site down?"</li>
+            <li>Wrap it in a loop: detect → diagnose → act → verify. That loop, not the model, is the product.</li>
+            <li>Schedule it in the cloud to run at 2am daily, even when your laptop is off.</li>
+            <li>Auto-remediate the safe fixes; trigger an email only for high-risk items that need a human.</li>
+          </ol>
+          <div class="toolrow"><span class="tool"><b>Claude</b> + VS Code</span><span class="tool">~600 lines, no CS degree</span><span class="tool">Cloud scheduler</span></div>
+          <div class="lens"><div class="lh"><img src="assets/canopy-mark.png" alt="" /> The Canopy lens</div><p>This is the real AI story for sellers in 2026: you can now build the internal tool you always wished you had. We help brands turn these one-off agents into reliable ops systems. <a href="https://canopymanagement.com/contact-us/" target="_blank" rel="noopener">Automate your ops →</a></p></div>
+        </div></div></div>
+      </article>
+
+      <!-- HACK 12 -->
+      <article class="hack reveal" data-cat="alexa">
+        <div class="hack-top" onclick="toggleHack(this)">
+          <div class="hack-num">12</div>
+          <div class="hack-meta">
+            <div class="hack-cats"><span class="cattag alexa">Alexa &amp; AEO</span></div>
+            <h3>Win the conversation before the buyer stops typing</h3>
+            <div class="who"><b>Peter Paul Man</b> · Intelligvee</div>
+            <p class="summary">Rufus is now Alexa, the brain is Cosmo. Win the brain, win the sale, and plain language beats keyword stacking. The biggest lever is the one most sellers skip: <b>pre-sale objection testing</b>.</p>
+          </div>
+          <div class="hack-toggle">How to run it <span class="chev">▾</span></div>
+        </div>
+        <div class="hack-detail"><div class="hack-detail-inner"><div class="detail-block">
+          <h4>How to run it</h4>
+          <ol class="steps">
+            <li>Upload your listing images + ASIN + title + bullets into Claude with a "listing action plan" prompt. It surfaces your hook, your differentiator, and the open buyer questions.</li>
+            <li>Go deeper: scan your category for overlapping claims, then scan your reviews.</li>
+            <li>The real unlock: run <b>pre-sale testing</b>. Put your product in front of real buyers and ask "what is your reason <i>not</i> to buy?"</li>
+            <li>Turn that objection list into Q&amp;A copy and into your first A+ Q&amp;A image, so you answer doubts before they kill the sale.</li>
+          </ol>
+          <div class="toolrow"><span class="tool"><b>Claude</b> for the listing plan</span><span class="tool">Pre-sale objection polls</span></div>
+        </div></div></div>
+      </article>
+
+      <!-- HACK 13 -->
+      <article class="hack reveal" data-cat="offamazon">
+        <div class="hack-top" onclick="toggleHack(this)">
+          <div class="hack-num">13</div>
+          <div class="hack-meta">
+            <div class="hack-cats"><span class="cattag">Off-Amazon</span></div>
+            <h3>$0 ad spend, 3 million views in 90 days</h3>
+            <div class="who"><b>Rafael Veloz</b> · Share Studio</div>
+            <p class="summary">Organic top-of-funnel content, no paid spend. One brand: <b>400K+ views → 11K clicks → 4% conversion → $13K revenue in 30 days</b>. 74 of every 100 people who land on Amazon buy something, so create the demand off-platform and route it in.</p>
+          </div>
+          <div class="hack-toggle">How to run it <span class="chev">▾</span></div>
+        </div>
+        <div class="hack-detail"><div class="hack-detail-inner"><div class="detail-block">
+          <h4>How to run it</h4>
+          <ol class="steps">
+            <li>Shoot real organic footage, then enhance it with AI. He calls it "organic AI," not fully synthetic, not fully manual.</li>
+            <li>Post across TikTok <i>and</i> the other socials everyone ignores, not just TikTok.</li>
+            <li>Track everything. You can only manage what you track; without tracking, you are guessing.</li>
+            <li>Keep iterating the content until you crack the code. The hack is mostly just doing the reps with a strategy.</li>
+          </ol>
+          <div class="toolrow"><span class="tool">Organic footage + AI enhance</span><span class="tool">Multi-platform posting</span><span class="tool">Rigorous tracking</span></div>
+        </div></div></div>
+      </article>
+
+      <!-- HACK 14 (RUNNER UP) -->
+      <article class="hack reveal" data-cat="alexa">
+        <div class="hack-top" onclick="toggleHack(this)">
+          <div class="hack-num">14</div>
+          <div class="hack-meta">
+            <div class="hack-cats"><span class="cattag alexa">Alexa &amp; AEO</span><span class="badge win" style="background:linear-gradient(120deg,#c9b06a,#e0c886)">★ Voted #2 hack</span></div>
+            <h3>Fix your categorization before it kills your traffic</h3>
+            <div class="who"><b>Vanessa Hung</b> · Online Seller Solutions</div>
+            <p class="summary">After Amazon's <b>Feb 26, 2025</b> flat-file change, three back-end attributes decide whether the algorithm (and Alexa) can find you: browse node, product type, and, most important now, the <b>item type keyword</b>. Your front-end category often no longer matches the back end.</p>
+          </div>
+          <div class="hack-toggle">How to run it <span class="chev">▾</span></div>
+        </div>
+        <div class="hack-detail"><div class="hack-detail-inner"><div class="detail-block">
+          <h4>How to run it</h4>
+          <ol class="steps">
+            <li>Check your back-end item type keyword. Front end may say "air mattresses" while the back end says "inflatable beds", close, but misaligned, and that costs traffic.</li>
+            <li>Download your <b>Category Listing Report</b> from Seller Central.</li>
+            <li>Run it through flatfiletransfer.com (a Claude skill) to see the exact item type keyword you <i>should</i> have.</li>
+            <li>Update title, bullets, and description to match, because Amazon now classifies your product from that content, not from a dropdown you pick.</li>
+          </ol>
+          <div class="toolrow"><span class="tool">Category Listing Report</span><span class="tool">flatfiletransfer.com (<b>Claude</b> skill)</span></div>
+          <div class="lens"><div class="lh"><img src="assets/canopy-mark.png" alt="" /> The Canopy lens</div><p>"Browse node is the highway, product type is the avenue, item type keyword is the street, your product is the house. If Alexa doesn't know your street, it never finds your house." Catalog hygiene like this is silent revenue. <a href="https://canopymanagement.com/contact-us/" target="_blank" rel="noopener">Get a catalog health check →</a></p></div>
+        </div></div></div>
+      </article>
+
+      <!-- HACK 15 (AEO with toggle) -->
+      <article class="hack reveal" data-cat="alexa">
+        <div class="hack-top" onclick="toggleHack(this)">
+          <div class="hack-num">15</div>
+          <div class="hack-meta">
+            <div class="hack-cats"><span class="cattag alexa">Alexa &amp; AEO</span></div>
+            <h3>AEO: get ranked inside Alexa shopping</h3>
+            <div class="who"><b>Noah</b> · My Amazon Guy</div>
+            <p class="summary">AEO (Answer Engine Optimization) is the new SEO for agentic commerce. Tested across ~5,000 products: you can go from 0-5 to <b>10-15 ranked questions in two weeks</b>. The #1 lever is not your title, it is your <b>bullet points</b>.</p>
+          </div>
+          <div class="hack-toggle">How to run it <span class="chev">▾</span></div>
+        </div>
+        <div class="hack-detail"><div class="hack-detail-inner"><div class="detail-block">
+          <h4>SEO vs AEO: what actually moves the needle</h4>
+          <div class="toggle-wrap">
+            <div class="toggle-tabs">
+              <button class="ttab active" onclick="switchTab(this,'seo')">Classic SEO</button>
+              <button class="ttab" onclick="switchTab(this,'aeo')">New AEO (Alexa)</button>
+            </div>
+            <div class="tpanel active" data-tab="seo">
+              <ul class="steps" style="counter-reset:none">
+                <li style="padding-left:0">Title is the #1 ranking factor.</li>
+                <li style="padding-left:0">Keyword coverage in title and back end drives indexing.</li>
+                <li style="padding-left:0">You optimize to match how people <i>type</i>.</li>
+              </ul>
+            </div>
+            <div class="tpanel" data-tab="aeo">
+              <ul class="steps" style="counter-reset:none">
+                <li style="padding-left:0"><b>Bullet points</b> are the #1 factor, write each one to answer a real buyer question.</li>
+                <li style="padding-left:0">The <b>A+ content FAQ</b> section is #2.</li>
+                <li style="padding-left:0">You optimize to match how people <i>ask</i>.</li>
+              </ul>
+            </div>
+          </div>
+          <h4 style="margin-top:26px">The setup</h4>
+          <ol class="steps">
+            <li>Pick a matched pair of competitor products in your category (just like finding SEO competitors).</li>
+            <li>Build an <b>intent profile</b>, intent is the biggest change coming to Amazon's algorithm.</li>
+            <li>Rewrite bullets to answer questions, add FAQ A+ modules, then draft/review title, bullets, description, A+.</li>
+            <li>Track question rankings manually for now; there is no dedicated tool yet, so pull each question and watch it.</li>
+          </ol>
+          <div class="toolrow"><span class="tool">~5,000 products tested</span><span class="tool">Bullets &gt; title for AEO</span><span class="tool">Manual rank tracking</span></div>
+        </div></div></div>
+      </article>
+
+      <!-- CASE BAND C: grid -->
+      <div class="case-band reveal">
+        <div class="case-grid">
+          <div class="ccard"><div class="n">+430%</div><div class="b">MaryRuth Organics</div><div class="d">Supplements · sales increase</div></div>
+          <div class="ccard"><div class="n">+579%</div><div class="b">Beauty brand</div><div class="d">YoY growth · $2.2M single month</div></div>
+          <div class="ccard"><div class="n">+650%</div><div class="b">Keranique</div><div class="d">PPC sales in 6 months</div></div>
+          <div class="ccard"><div class="n">10.4x</div><div class="b">Surviveware</div><div class="d">Return on ad spend</div></div>
+        </div>
+      </div>
+
+      <!-- HACK 16 -->
+      <article class="hack reveal" data-cat="offamazon">
+        <div class="hack-top" onclick="toggleHack(this)">
+          <div class="hack-num">16</div>
+          <div class="hack-meta">
+            <div class="hack-cats"><span class="cattag">Off-Amazon</span></div>
+            <h3>The diversification play: build revenue Amazon can't suspend</h3>
+            <div class="who"><b>Isabela Reese</b> · Serial operator</div>
+            <p class="summary">Don't keep every egg in Amazon's basket. Her example: two horseback-riding schools, 500 riders, ~$500-600 per customer per month, <b>two seven-figure locations in 18 months</b>, recurring revenue nobody can suspend. She modeled the entire business in a Claude app first.</p>
+          </div>
+          <div class="hack-toggle">How to run it <span class="chev">▾</span></div>
+        </div>
+        <div class="hack-detail"><div class="hack-detail-inner"><div class="detail-block">
+          <h4>How to run it</h4>
+          <ol class="steps">
+            <li>Pick a recurring-revenue idea you'd own outright (platform, customer, cash flow all yours).</li>
+            <li>Build a quick Claude app to model it: addressable market, investment, runway, churn, LTV, month-over-month growth.</li>
+            <li>Pressure-test the numbers (her model projected ~$58.50 LTV per customer and profitability by month 8).</li>
+            <li>Redirect tight-margin Amazon profit into the asset you control, so one suspension can't end your business.</li>
+          </ol>
+          <div class="toolrow"><span class="tool"><b>Claude</b>-built financial model</span><span class="tool">Recurring-revenue model</span></div>
+        </div></div></div>
+      </article>
+
+      <!-- HACK 17 -->
+      <article class="hack reveal" data-cat="ppc">
+        <div class="hack-top" onclick="toggleHack(this)">
+          <div class="hack-num">17</div>
+          <div class="hack-meta">
+            <div class="hack-cats"><span class="cattag ppc">PPC &amp; Launch</span></div>
+            <h3>The launch ROAS playbook from 10,000 campaigns</h3>
+            <div class="who"><b>Seth Hurd</b> · Brandexpand</div>
+            <p class="summary">From 10,000+ campaigns and 1.2M orders, the highest-ROAS launch framework <b>by category</b>. External traffic drives the velocity Amazon rewards. Common thread: 95-100% discount, 1-3 target keywords, a 2-3 week window.</p>
+          </div>
+          <div class="hack-toggle">How to run it <span class="chev">▾</span></div>
+        </div>
+        <div class="hack-detail"><div class="hack-detail-inner"><div class="detail-block">
+          <h4>The category frameworks (top 20% of launches)</h4>
+          <div class="mtable">
+            <div class="r"><div class="c k">Beauty &amp; Personal Care · launch in first 6 weeks, ~113 units</div><div class="c v">17.4x ROAS</div></div>
+            <div class="r"><div class="c k">Supplements · ~123 units, staircase ramp</div><div class="c v">12.4x ROAS</div></div>
+            <div class="r"><div class="c k">Health &amp; Household · new products win, ~83 units</div><div class="c v">22.1x ROAS</div></div>
+            <div class="r"><div class="c k">Home &amp; Kitchen · mature products (1yr+) win, ~112 units</div><div class="c v">31.2x ROAS</div></div>
+          </div>
+          <ol class="steps" style="margin-top:18px">
+            <li>Match the framework to your category and product life stage (launches work for mature products too, not just new ones).</li>
+            <li>Run external traffic at a 95-100% discount over a 2-3 week window on 1-3 target keywords.</li>
+            <li>Watch the bell curve: past the peak, more units means diminishing ROAS, you rank higher but earn less per promo.</li>
+            <li>Collect AI-summarized buyer feedback from the promo (images, title, pricing, post-purchase) as the real deliverable; ranking is the by-product.</li>
+          </ol>
+          <div class="toolrow"><span class="tool">External-traffic launch network</span><span class="tool">95-100% off, 1-3 keywords</span></div>
+          <div class="lens"><div class="lh"><img src="assets/canopy-mark.png" alt="" /> The Canopy lens</div><p>Launch velocity plus the right keywords is how brands break in. A staircase launch like this is part of how we drove a beauty brand to <b>+579% YoY and a $2.2M month</b>. <a href="https://canopymanagement.com/contact-us/" target="_blank" rel="noopener">Plan your next launch with us →</a></p></div>
+        </div></div></div>
+      </article>
+
+      <!-- HACK 18 (CHAMP) -->
+      <article class="hack reveal" data-cat="alexa">
+        <div class="hack-top" onclick="toggleHack(this)">
+          <div class="hack-num">18</div>
+          <div class="hack-meta">
+            <div class="hack-cats"><span class="cattag alexa">Alexa &amp; AEO</span><span class="badge champ">Defending champion</span></div>
+            <h3>Become the product Alexa actually recommends</h3>
+            <div class="who"><b>Vincenzo Toscano</b> · Ecomcy</div>
+            <p class="summary">When a shopper asks Alexa for "a water bottle that keeps drinks cold for 24 hours," exactly one product gets named. This is the playbook to be that product, built on facts, use cases, and consistency, not keyword stuffing.</p>
+          </div>
+          <div class="hack-toggle">How to run it <span class="chev">▾</span></div>
+        </div>
+        <div class="hack-detail"><div class="hack-detail-inner"><div class="detail-block">
+          <h4>How to run it</h4>
+          <ol class="steps">
+            <li>Win the <b>Amazon Choice</b> badge, it is the number-one shortcut to being recommended by Alexa (driven by conversion/return rate, competitive pricing, review quality).</li>
+            <li>Put the primary benefit <b>first in the title</b> ("...keeps drinks cold for 24 hours"). It is giving a real index/rank boost.</li>
+            <li>Reverse-engineer the use cases you want Alexa to answer (hiking, road trip, etc.), then rewrite everything semantically by day 2-5, bullets and images especially, with reviews that validate the claim.</li>
+            <li>Stay consistent: stock availability, stable pricing, steady review velocity. Combine with A/B testing by day 14. If you already optimize for Rufus, you are most of the way to Alexa.</li>
+          </ol>
+          <div class="toolrow"><span class="tool">Amazon Choice badge</span><span class="tool">Benefit-first titles</span><span class="tool">Use-case semantic rewrite</span></div>
+          <div class="lens"><div class="lh"><img src="assets/canopy-mark.png" alt="" /> The Canopy lens</div><p>Alexa optimization is where SEO is heading, and where most brands are flying blind. Getting in early is the single biggest opportunity in this guide. <a href="https://canopymanagement.com/contact-us/" target="_blank" rel="noopener">Get ahead of the Alexa shift →</a></p></div>
+        </div></div></div>
+      </article>
+
+    </div><!-- /hacks -->
+  </div>
+</section>
+
+<!-- ===================== FINAL CTA ===================== -->
+<section class="final" id="work">
+  <div class="wrap">
+    <img class="mark" src="assets/canopy-mark.png" alt="Canopy mark" />
+    <h2 class="reveal">Your biggest months on Amazon, Walmart, and Shopify <span class="it">are just a click away.</span></h2>
+    <p class="reveal d1">You have the 18 hacks. If you would rather have an award-winning team run them, plug the leaks, win the Buy Box, and get you ranked for Alexa, that is exactly what we do.</p>
+    <div class="fcta reveal d1">
+      <a class="btn-lg btn-cream" href="https://canopymanagement.com/contact-us/" target="_blank" rel="noopener">Book your free strategy call <span class="arr">→</span></a>
+      <a class="btn-lg btn-ghost" href="https://canopymanagement.com/contact-us/" target="_blank" rel="noopener">Get a free account audit</a>
+    </div>
+    <p class="micro reviews reveal d2">5.0 on Google · 4.9 on Clutch · 4.8 on Trustpilot · 99.1% partner retention</p>
+
+    <div class="gotit reveal d2">
+      <h4>How you got this guide</h4>
+      <ol>
+        <li><b>Connected</b> with Brian Burt on LinkedIn.</li>
+        <li><b>Liked</b> the post so more operators could find it.</li>
+        <li><b>Commented "HACKS"</b> and we sent it straight over.</li>
+      </ol>
+      <p style="color:#cfe3b4;font-size:14px;margin-top:14px">Know a seller who needs this? Send them the link, then book your own call above.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="foot">
+  <div class="wrap">
+    <img src="assets/canopy-logo.png" alt="Canopy Management" style="filter:brightness(0) invert(1)" />
+    <div class="links">
+      <a href="https://canopymanagement.com/contact-us/" target="_blank" rel="noopener">Contact</a>
+      <a href="https://canopymanagement.com/case-studies/" target="_blank" rel="noopener">Case Studies</a>
+      <a href="https://canopymanagement.com/" target="_blank" rel="noopener">canopymanagement.com</a>
+    </div>
+    <div class="fine">Curated by Canopy Management from the public "Hack Series" livestream (June 24, 2026), hosted by Nick Bani. All hacks credited to their original presenters; tools and discount codes belong to those presenters. Canopy case-study metrics are drawn from canopymanagement.com. Results focused. Performance based.</div>
+  </div>
+</footer>
+
+<script>
+/* ---------- scroll progress ---------- */
+const prog = document.getElementById('progress');
+function onScroll(){
+  const h = document.documentElement;
+  const sc = (h.scrollTop) / (h.scrollHeight - h.clientHeight);
+  prog.style.width = (sc*100) + '%';
+}
+document.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+/* ---------- reveal on scroll ---------- */
+const io = new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+},{threshold:.12, rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+/* ---------- count up ---------- */
+function animateCount(el){
+  const target = parseFloat(el.dataset.count);
+  const dec = parseInt(el.dataset.dec||'0');
+  const pre = el.dataset.prefix||''; const suf = el.dataset.suffix||'';
+  const dur = 1500; const start = performance.now();
+  function tick(now){
+    const p = Math.min((now-start)/dur, 1);
+    const eased = 1 - Math.pow(1-p, 3);
+    const val = (target*eased).toFixed(dec);
+    el.textContent = pre + Number(val).toLocaleString(undefined,{minimumFractionDigits:dec,maximumFractionDigits:dec}) + suf;
+    if(p<1) requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+}
+const cio = new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{ if(e.isIntersecting && e.target.dataset.count){ animateCount(e.target); cio.unobserve(e.target); } });
+},{threshold:.6});
+document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
+
+/* ---------- hack accordions ---------- */
+function toggleHack(top){ top.closest('.hack').classList.toggle('open'); }
+
+/* ---------- filters ---------- */
+const filterMap = { all:null };
+document.getElementById('filters').addEventListener('click', (e)=>{
+  const pill = e.target.closest('.fpill'); if(!pill) return;
+  document.querySelectorAll('.fpill').forEach(p=>p.classList.remove('active'));
+  pill.classList.add('active');
+  const f = pill.dataset.filter;
+  document.querySelectorAll('.hack').forEach(h=>{
+    const show = (f==='all' || h.dataset.cat===f);
+    h.classList.toggle('hide', !show);
+  });
+});
+
+/* ---------- SEO/AEO tab toggle ---------- */
+function switchTab(btn, tab){
+  const wrap = btn.closest('.toggle-wrap');
+  wrap.querySelectorAll('.ttab').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  wrap.querySelectorAll('.tpanel').forEach(p=>p.classList.toggle('active', p.dataset.tab===tab));
+}
+
+/* ---------- save as PDF (opens all accordions first) ---------- */
+function savePDF(){
+  document.querySelectorAll('.hack').forEach(h=>h.classList.add('open'));
+  setTimeout(()=>window.print(), 350);
+}
+window.addEventListener('beforeprint', ()=>document.querySelectorAll('.hack').forEach(h=>h.classList.add('open')));
+</script>
+</body>
+</html>
